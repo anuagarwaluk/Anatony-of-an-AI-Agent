@@ -6,6 +6,14 @@ Anyone can wire a model to a few tools and record a demo. The hard questions arr
 
 ![Architecture](assets/architecture-diagram.png)
 
+
+
+<img width="1663" height="528" alt="Screenshot 2026-08-23 at 12 41 45" src="https://github.com/user-attachments/assets/11fdad34-2bc2-4768-8db1-0bc4e90cee43" />
+<img width="1690" height="500" alt="Screenshot 2026-08-23 at 12 42 12" src="https://github.com/user-attachments/assets/58cc8ba2-b5eb-426e-8cbb-0b26fd59991c" />
+<img width="1793" height="867" alt="Screenshot 2026-08-23 at 12 44 52" src="https://github.com/user-attachments/assets/b5f11c5e-8bd8-4305-af60-e7dbdeee684e" />
+
+
+
 ## What this repository demonstrates
 
 | # | Module | AgentCore service | What the code does |
