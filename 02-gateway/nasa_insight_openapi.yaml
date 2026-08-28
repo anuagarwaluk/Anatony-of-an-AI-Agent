@@ -1,0 +1,37 @@
+openapi: 3.0.3
+info:
+  title: NASA InSight Mars Weather Service
+  description: >
+    Weather measurements from the InSight lander at Elysium Planitia, Mars.
+    Registered with AgentCore Gateway so agents can call it as an MCP tool.
+  version: "1.0"
+servers:
+  - url: https://api.nasa.gov
+paths:
+  /insight_weather/:
+    get:
+      operationId: getMarsWeather
+      summary: Get recent weather measurements from Mars
+      description: >
+        Returns per-sol summaries of temperature, wind and pressure for the
+        seven most recent available Martian sols.
+      parameters:
+        - name: feedtype
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [json]
+        - name: ver
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: ["1.0"]
+      responses:
+        "200":
+          description: Weather summaries keyed by sol number
+          content:
+            application/json:
+              schema:
+                type: object

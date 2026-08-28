@@ -4,11 +4,7 @@ Hands-on implementation of all six Amazon Bedrock AgentCore services, built whil
 
 Anyone can wire a model to a few tools and record a demo. The hard questions arrive afterwards. Who may invoke the agent? What is isolated per user? What does the agent remember, and where does that data live? What trace exists when it misbehaves? What does it cost at zero traffic? This repository answers each of those questions with working code, one AgentCore service at a time.
 
-
-<img width="1663" height="528" alt="Screenshot 2026-08-23 at 12 41 45" src="https://github.com/user-attachments/assets/e3346648-6a7e-42da-8b6d-b4e6f1ae1860" />
-<img width="1690" height="500" alt="Screenshot 2026-08-23 at 12 42 12" src="https://github.com/user-attachments/assets/41b39880-7a31-41e3-b9b2-c48c47b032a3" />
-<img width="1793" height="867" alt="Screenshot 2026-08-23 at 12 44 52" src="https://github.com/user-attachments/assets/214ef571-65b0-4a1b-9961-d972cc482b69" />
-
+![Architecture](assets/architecture-diagram.png)
 
 ## What this repository demonstrates
 
@@ -82,9 +78,10 @@ assets/              Architecture diagram and screenshots
 This is my own implementation, written after completing the AWS workshop. It follows the patterns documented in the [AgentCore developer guide](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html) and the [awslabs samples](https://github.com/awslabs/amazon-bedrock-agentcore-samples), and contains no copied workshop content. It is educational code: error handling is kept minimal so the service calls stay readable, and it is not hardened for production use.
 
 ## About
-*Built and measured by Anu Agarwal — [linkedin.com/in/agarwalanu](https://www.linkedin.com/in/agarwalanu)*
 
-<img width="732" height="56" alt="image" src="https://github.com/user-attachments/assets/6d6d2775-4fcf-45af-a872-aa3b19b7db72" />
+I am Anu Agarwal, a UK-based AWS Solutions Architect and technical programme leader. I have led multi-billion-dollar financial systems transformation programmes at Amazon Prime Video and a UK-wide Cloud-to-AWS procurement programme spanning 11,500 Post Office branches. I write about cloud architecture and taking technology from prototype to production.
+
+LinkedIn: [linkedin.com/in/agarwalanu](https://www.linkedin.com/in/agarwalanu)
 
 ## References
 
@@ -93,7 +90,3 @@ This is my own implementation, written after completing the AWS workshop. It fol
 - Developer guide: https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html
 - Pricing: https://aws.amazon.com/bedrock/agentcore/pricing/
 - Gartner press release (25 June 2025): https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027
-
-
-
-
